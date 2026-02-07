@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.30;
+
 contract CSETest {
     function a() external pure returns (bytes32 v1, bytes32 v2) {
         assembly {
